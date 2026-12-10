@@ -1,3 +1,210 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>採用LP デザイン案</title>
-<style>body{margin:0;background:#fff}img{display:block;width:100%;max-width:1440px;margin:0 auto}</style></head>
-<body><img src="design.png" alt="採用LP デザイン案"></body></html>
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=1440"><meta name="robots" content="noindex"><title>荏田防水 採用LP デザイン案</title>
+<style>
+/* 荏田防水サイト(edabousui.co.jp)の実測値に合わせる: 主色#35BFF0 差し色#F0B21D 文字#141414/#2F2F2F 地#FFF/#F3FCFF/#F8F8F8 罫線#E7E7E7 幅1080 */
+:root{--sky:#35BFF0;--yel:#F0B21D;--ink:#141414;--ink2:#2F2F2F;--pale:#F3FCFF;--gray:#F8F8F8;--line:#E7E7E7;--navy:#0B2E6F}
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden}body{width:1440px;margin:0 auto;background:#fff;color:var(--ink);font-family:"Yu Gothic","YuGothic","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP",Meiryo,sans-serif;font-weight:500;font-size:18px;line-height:2.2;letter-spacing:.1em}
+.min{font-family:"Times New Roman","YuMincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP","BIZ UDPMincho",serif;font-weight:600}
+.tate{writing-mode:vertical-rl}
+section{position:relative}
+.w{width:1080px;margin:0 auto;position:relative}
+.mk{background:linear-gradient(transparent 62%,rgba(240,178,29,.45) 62%)}
+/* header (サイトと同じ作り) */
+header{height:104px;display:flex;align-items:center;padding:0 0 0 30px;background:#fff;position:relative;z-index:3}
+header .logo{width:214px;height:66px;background:url(img/headerlogo.png) left center/contain no-repeat}
+header nav{margin-left:auto;display:flex;height:104px}
+header nav span{display:flex;align-items:center;padding:0 30px;font-size:16px;font-weight:700;letter-spacing:.05em}
+header nav span.on{color:var(--sky);box-shadow:inset 0 -3px 0 var(--sky)}
+header nav b{width:150px;background:var(--yel);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:.05em;margin-left:20px}
+/* FV */
+#fv{background:#fff}
+#fv .ph{height:680px;background:url(img/topimg02.jpg) center 42%/cover}
+#fv .box{position:absolute;left:180px;top:140px;width:420px;height:610px;background:rgba(255,255,255,.95);display:flex;flex-direction:row-reverse;justify-content:center;gap:30px;padding-top:50px;border-top:6px solid var(--sky)}
+#fv .big{font-size:50px;line-height:1.3;letter-spacing:.08em;color:var(--ink2)}
+#fv .big span{display:block}#fv .big .l2{padding-top:1em}
+#fv .sub{font-size:21px;line-height:1.6;letter-spacing:.12em;color:var(--ink2);margin-top:30px}
+#fv .three{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px;position:relative}
+#fv .pt{background:#fff;border:1px solid var(--sky)}
+#fv .pt .im{height:150px;background-size:cover}
+#fv .pt p{font-size:30px;line-height:1.5;letter-spacing:.12em;text-align:center;padding:22px 0 24px;color:var(--ink2)}
+#fv .pt p i{font-style:normal;background:linear-gradient(transparent 64%,rgba(240,178,29,.5) 64%)}
+#fv .job{margin:34px 0 0;padding:16px 0 72px;font-size:17px;line-height:2;letter-spacing:.06em;color:var(--ink2);border-top:1px solid var(--line)}
+/* catch */
+#catch{background:var(--pale);padding:110px 0 120px}
+#catch .w{display:grid;grid-template-columns:560px 1fr;gap:60px;align-items:start}
+#catch p{font-size:18px;line-height:2.2}
+#catch p.h{font-size:30px;line-height:1.9;color:var(--ink2);margin-bottom:34px;letter-spacing:.12em}
+#catch .q{margin-top:44px;padding-top:40px;border-top:1px solid #cfe9f5}
+#catch .q .v{display:block;font-size:24px;line-height:1.9;color:var(--ink2);margin:14px 0}
+#catch .pics{position:relative;height:560px}
+#catch .p1{position:absolute;right:0;top:0;width:460px;height:345px;background:url(img/crew.jpg) center/cover}
+#catch .p2{position:absolute;left:0;top:300px;width:300px;height:226px;background:url(img/smile.jpg) center 20%/cover;border:8px solid #fff}
+/* appeal */
+#appeal{background:#fff;padding:0 0 120px}
+#appeal .band{height:400px;background:url(img/dinner.jpg) center 55%/cover}
+#appeal .w{display:grid;grid-template-columns:230px 1fr;gap:50px;margin-top:-90px}
+#appeal h2{background:#fff;border-left:6px solid var(--sky);padding:40px 26px 40px 20px;height:660px;font-size:34px;line-height:1.5;letter-spacing:.14em;color:var(--ink2)}
+#appeal h2 span{display:block}#appeal h2 .l2{padding-top:1em}
+#appeal .body{padding-top:130px}
+#appeal .body p{margin-bottom:34px}
+#appeal .body p.mi{font-size:25px;line-height:1.8;color:var(--ink2);letter-spacing:.1em;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#appeal ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 44px}
+#appeal li{border:1px solid var(--sky);padding:18px 24px;font-size:21px;font-weight:700;display:flex;align-items:center;gap:16px;letter-spacing:.06em;line-height:1.6}
+#appeal li::before{content:"";width:10px;height:10px;background:var(--sky);flex:none}
+#appeal li.big{grid-column:span 2;font-size:32px;padding:26px 30px;background:var(--pale)}
+#appeal li.big::before{width:14px;height:14px;background:var(--yel)}
+/* holiday */
+#holiday{background:var(--gray);padding:110px 0 120px}
+#holiday .w{display:grid;grid-template-columns:150px 1fr 330px;gap:50px}
+#holiday h2{border-left:6px solid var(--sky);padding:0 26px 0 20px;font-size:40px;letter-spacing:.3em;color:var(--ink2);height:330px}
+#holiday .k{background:#fff;border:1px solid var(--sky);padding:24px 36px;font-size:30px;color:var(--ink2);display:flex;align-items:baseline;gap:6px;letter-spacing:.1em}
+#holiday .k b{font-size:92px;line-height:1.1;font-weight:600;letter-spacing:.02em;background:linear-gradient(transparent 70%,rgba(240,178,29,.55) 70%);padding:0 6px}
+#holiday .list{margin-top:26px;border-top:1px solid #d8d8d8}
+#holiday .row{border-bottom:1px solid #d8d8d8;padding:16px 4px;font-size:20px;display:flex;align-items:center;gap:18px}
+#holiday .row::before{content:"";width:10px;height:10px;background:var(--sky);flex:none}
+#holiday .pics div{height:240px;background-size:cover;margin-bottom:20px}
+/* model salary */
+#salary{background:#fff;padding:110px 0 110px}
+#salary .w{display:grid;grid-template-columns:150px 1fr;gap:50px}
+#salary h2{border-left:6px solid var(--sky);padding:0 26px 0 20px;font-size:40px;letter-spacing:.3em;color:var(--ink2);height:330px}
+#salary .lead{font-size:20px;color:var(--ink2);margin-bottom:26px}
+#salary .cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#salary .c{border:1px solid var(--sky);background:#fff;padding:24px 22px 18px}
+#salary .tg{display:inline-block;background:var(--sky);color:#fff;font-size:15px;font-weight:700;line-height:1;padding:7px 12px;letter-spacing:.1em}
+#salary h3{font-size:28px;line-height:1.5;color:var(--ink2);margin-top:14px;letter-spacing:.1em}
+#salary .pf{font-size:15px;line-height:1.7;color:#555;letter-spacing:.04em;padding-bottom:12px;border-bottom:1px solid var(--line)}
+#salary .yr{font-size:20px;color:var(--ink2);margin:14px 0 8px;letter-spacing:.06em}
+#salary .yr b{font-size:58px;line-height:1.1;font-weight:600;letter-spacing:.02em;background:linear-gradient(transparent 70%,rgba(240,178,29,.55) 70%);padding:0 4px}
+#salary table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.7}
+#salary td{white-space:nowrap;border-bottom:1px solid var(--line);padding:7px 2px;letter-spacing:.04em}
+#salary td+td{text-align:right}
+#salary .note{margin-top:22px;font-size:15px;line-height:1.9;color:#555;letter-spacing:.04em}
+#salary .note b{color:var(--ink2)}
+/* apply (ご提案:応募の導線) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:var(--yel);color:#fff;font-weight:700;letter-spacing:.12em;text-decoration:none;border:none;cursor:pointer;font-family:inherit}
+.btn::after{content:"";width:9px;height:9px;border-top:2px solid #fff;border-right:2px solid #fff;transform:rotate(45deg)}
+#fv .cta{text-align:center;margin-top:40px}
+#fv .cta .btn{width:520px;height:76px;font-size:24px}
+#fv .cta small{display:block;font-size:15px;color:#555;margin-top:10px;letter-spacing:.06em}
+#apply{background:var(--pale);padding:110px 0 120px}
+#apply .w{display:grid;grid-template-columns:150px 1fr;gap:50px}
+#apply h2{border-left:6px solid var(--sky);padding:0 26px 0 20px;font-size:40px;letter-spacing:.3em;color:var(--ink2);height:330px}
+#apply .lead{font-size:20px;color:var(--ink2);margin-bottom:26px}
+#apply form{background:#fff;border:1px solid var(--sky);padding:40px 50px 44px}
+#apply .f{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:18px;line-height:1.6}
+#apply .f>span{font-weight:700;color:var(--ink2)}
+#apply .f em{font-style:normal;font-size:13px;font-weight:700;color:#fff;background:var(--sky);padding:2px 8px;margin-left:10px;letter-spacing:.05em}
+#apply .f em.o{background:#9a9a9a}
+#apply input[type=text],#apply input[type=tel],#apply textarea{width:100%;border:1px solid #cfcfcf;padding:10px 14px;font:inherit;font-size:17px;background:#fff}
+#apply input.s{width:160px}
+#apply textarea{height:96px;resize:vertical}
+#apply .ch{display:flex;flex-wrap:wrap;gap:10px 26px}
+#apply .ch label{display:flex;align-items:center;gap:8px;white-space:nowrap}
+#apply .ch input{accent-color:var(--sky);width:18px;height:18px}
+#apply .send{text-align:center;margin-top:34px}
+#apply .send .btn{width:440px;height:72px;font-size:22px}
+#apply .soft{text-align:center;font-size:18px;color:var(--ink2);margin-top:18px}
+#apply .tel{text-align:center;font-size:16px;color:#555;margin-top:6px;letter-spacing:.06em}
+#apply .tel b{font-size:22px;color:var(--ink2);margin:0 8px}
+#apply .pn{margin-top:22px;font-size:14px;color:#555;text-align:right}
+.float{position:fixed;right:30px;bottom:120px;z-index:10;width:240px;height:64px;font-size:17px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+footer{height:8px;background:var(--sky)}
+</style></head><body>
+<section id="fv">
+ <header><div class="logo layer-photo"></div><nav class="layer-text"><span>事業内容</span><span>施工実績</span><span>企業情報</span><span class="on">採用情報</span><b>お問い合わせ</b></nav></header>
+ <div class="ph layer-photo"></div>
+ <div class="box min"><div class="tate big layer-text"><span>「そんな都合の</span><span class="l2">いい仕事ある？」</span></div><div class="tate sub layer-text">——防水工事、意外と知られていません。</div></div>
+ <div class="w">
+  <div class="three">
+   <div class="pt"><div class="im layer-photo" style="background-image:url(img/golf.jpg);background-position:center 60%"></div><p class="min layer-text"><i>土日休めて、</i></p></div>
+   <div class="pt"><div class="im layer-photo" style="background-image:url(img/crew.jpg);background-position:center 30%"></div><p class="min layer-text"><i>職場の雰囲気も良く、</i></p></div>
+   <div class="pt"><div class="im layer-photo" style="background-image:url(img/topimg.jpg);background-position:center 40%"></div><p class="min layer-text"><i>手に職もつく。</i></p></div>
+  </div>
+  <div class="cta layer-text"><a class="btn min" href="#apply">まずは話を聞きに行く</a><small>堅苦しくないので、気軽に来てもらえれば嬉しいです。</small></div>
+  <div class="job layer-text">現場作業員（防水工事）／未経験歓迎・20〜30代活躍中<br>営業、現場管理（防水工事）／未経験歓迎・20〜30代活躍中</div>
+ </div>
+</section>
+<section id="catch">
+ <div class="w">
+  <div class="txt layer-text">
+   <p class="h min">建設業のイメージとは少し違う話をします。</p>
+   <p>怒鳴り声はなく、重い荷物はクレーンが運び、連絡はスマホで完結する。<br>30代前半が中心の穏やかな職場で、60歳になっても使えるスキルが身につく仕事です。</p>
+   <p class="q">他の現場で一緒になった職人さんから、よく言われます。<span class="v min">「荏田防水さんって、建設業っぽくないよね」<br>「みんな静かで穏やかだね」と。</span>同じ業界の職人に驚かれるくらい、この会社の空気は珍しいようです。</p>
+  </div>
+  <div class="pics"><div class="p1 layer-photo"></div><div class="p2 layer-photo"></div></div>
+ </div>
+</section>
+<section id="appeal">
+ <div class="band layer-photo"></div>
+ <div class="w">
+  <h2 class="tate min layer-text"><span>【「今の仕事、</span><span class="l2">なんか違う」と</span><span class="l2">思い始めている方へ】</span></h2>
+  <div class="body layer-text">
+   <p>飲食・物流・製造・警備——体を使う仕事をしていて、<span class="mk">「休みが取れない」「残業代がきちんと出ない」「将来どうなるかわからない」</span>と感じている方に、この求人を届けたいと思っています。</p>
+   <p class="mi min">荏田防水は、正直給料がとびぬけて高い会社ではありません。<br>ただ、当たり前のことを当たり前にやっています。</p>
+   <ul><li class="big">残業代は1分単位で全額支給</li><li>有給休暇の取得を積極的に推進</li><li>賞与あり（業績連動）</li><li>育児休業の取得実績あり</li><li class="big">土日休みが基本</li></ul>
+   <p>「休みを優先してプライベートを充実させたい」という方にとって、居心地がいい職場だと思います。子どもが生まれた、これから家庭を持つ——そういうタイミングの方も、ここなら両立しやすいはずです。</p>
+   <p>実際に在籍するメンバーの多くが「休み優先」のスタイルで働いています。もちろん、もっと稼ぎたい月は残業や休日出勤で調整することも可能。自分のペースで働き方を選べる職場です。</p>
+  </div>
+ </div>
+</section>
+<section id="holiday">
+ <div class="w">
+  <h2 class="tate min layer-text">休暇・休日</h2>
+  <div class="layer-text">
+   <div class="k min">年間休日<b>115</b>日</div>
+   <div class="list">
+    <div class="row">週休二日制（土日休み中心）</div>
+    <div class="row">GW休暇・夏季休暇・年末年始休暇</div>
+    <div class="row">有給休暇（取得推進）</div>
+    <div class="row">育児休業（取得実績あり）</div>
+    <div class="row">代休制度あり</div>
+   </div>
+  </div>
+  <div class="pics"><div class="layer-photo" style="background-image:url(img/golf_range.jpg);background-position:center"></div><div class="layer-photo" style="background-image:url(img/bbq.jpg);background-position:center"></div></div>
+ </div>
+</section>
+<section id="salary">
+ <div class="w">
+  <h2 class="tate min layer-text">モデル年収</h2>
+  <div class="layer-text">
+   <p class="lead min">未経験で入社した方の、年数ごとの年収の例です。</p>
+   <div class="cs">
+    <div class="c"><span class="tg">事例1</span><h3 class="min">入社1年目</h3><p class="pf">23歳／前職 飲食<br>未経験で入社</p>
+     <p class="yr">年収 <b class="min">315</b>万円</p>
+     <table><tr><td>月給</td><td>22万円</td></tr><tr><td>残業代 月15時間</td><td>年29万円</td></tr><tr><td>賞与</td><td>年22万円</td></tr></table></div>
+    <div class="c"><span class="tg">事例2</span><h3 class="min">入社3年目</h3><p class="pf">26歳／前職 物流<br>1〜2人で現場を担当</p>
+     <p class="yr">年収 <b class="min">400</b>万円</p>
+     <table><tr><td>月給</td><td>27万円</td></tr><tr><td>残業代 月15時間</td><td>年36万円</td></tr><tr><td>賞与</td><td>年40万円</td></tr></table></div>
+    <div class="c"><span class="tg">事例3</span><h3 class="min">資格取得・職長</h3><p class="pf">30歳／入社6年目<br>2級防水施工技士</p>
+     <p class="yr">年収 <b class="min">506</b>万円</p>
+     <table><tr><td>月給</td><td>33万円</td></tr><tr><td>残業代 月15時間</td><td>年44万円</td></tr><tr><td>賞与</td><td>年66万円</td></tr></table></div>
+   </div>
+   <p class="note">残業代は1分単位で全額支給します。賞与は業績により変わります。<br><b>※金額は仮の数字です。御社の実際の支給例をもとに差し替えます。</b></p>
+  </div>
+ </div>
+</section>
+<section id="apply">
+ <div class="w">
+  <h2 class="tate min layer-text">応募フォーム</h2>
+  <div class="layer-text">
+   <p class="lead min">ぜひ一度話を聞きにきてください。</p>
+   <form onsubmit="return false">
+    <label class="f"><span>お名前<em>必須</em></span><input type="text" placeholder="例)荏田 太郎"></label>
+    <label class="f"><span>年齢<em>必須</em></span><div><input class="s" type="text" inputmode="numeric" placeholder="例)25"> 歳</div></label>
+    <label class="f"><span>電話番号<em>必須</em></span><input type="tel" placeholder="例)090-1234-5678"></label>
+    <div class="f"><span>今のお仕事<em>必須</em></span><div class="ch"><label><input type="radio" name="job">飲食</label><label><input type="radio" name="job">物流</label><label><input type="radio" name="job">製造</label><label><input type="radio" name="job">警備</label><label><input type="radio" name="job">その他</label></div></div>
+    <div class="f"><span>希望の職種<em>必須</em></span><div class="ch"><label><input type="radio" name="kind">現場作業員</label><label><input type="radio" name="kind">営業</label><label><input type="radio" name="kind">現場管理</label></div></div>
+    <div class="f"><span>ご連絡の希望<em>必須</em></span><div class="ch"><label><input type="radio" name="contact">電話</label><label><input type="radio" name="contact">SMS</label><label><input type="radio" name="contact">メール</label></div></div>
+    <label class="f" style="border-bottom:none"><span>ひとこと<em class="o">任意</em></span><textarea placeholder="聞いてみたいこと・見学の希望日など"></textarea></label>
+    <div class="send"><button class="btn min" type="submit">話を聞きに行く</button></div>
+    <p class="soft min">堅苦しくないので、気軽に来てもらえれば嬉しいです。</p>
+    <p class="tel">お電話でも<b>046-272-7477</b>(平日10:00〜17:00)</p>
+   </form>
+   <p class="pn">※応募の導線はご提案として加えています</p>
+  </div>
+ </div>
+</section>
+<a class="btn min float layer-text" href="#apply">まずは話を聞きに行く</a>
+<footer></footer>
+</body></html>
